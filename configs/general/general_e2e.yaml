@@ -1,5 +1,5 @@
 # General settings
-name: 'exp2' # Warning: 'debug' and 'test' are reserved name that have a special behavior
+name: 'exp4_rand_abl' # Warning: 'debug' and 'test' are reserved name that have a special behavior
 
 parent_dir: '.'
 
@@ -10,10 +10,10 @@ num_nodes: 4
 
 
 decoder: '/scratch/project_462001155/lindl/DiffEIMS/data/checkpoints/checkpoints/pretrain/decoder_09nov26_last.ckpt' # '/scratch/project_462001155/lindl/DiffEIMS/data/checkpoints/checkpoints/pretrain/decoder58.pt'
-encoder: '/scratch/project_462001155/lindl/DiffEIMS/data/checkpoints/checkpoints/post_preproc_fix/.ckpt' # '/scratch/project_462001155/lindl/DiffEIMS/data/checkpoints/checkpoints/post_preproc_fix/pretr_encoder_both.ckpt' 
+encoder: '/scratch/project_462001155/lindl/DiffEIMS/outputs/2026-10-30/09-13-12-pretr_enc_rand/checkpoints/pretr_enc_rand/last.ckpt' # '/scratch/project_462001155/lindl/DiffEIMS/data/checkpoints/checkpoints/post_preproc_fix/pretr_enc_full_sample.ckpt'
 resume: null # If resume, path to ckpt file from outputs direpctory in main directory
 test_only: null
-load_weights: null
+load_weights: null # '/scratch/project_462001155/lindl/DiffEIMS/outputs/2026-11-27/24084482-exp2/checkpoints/exp2/last.ckpt'
 
 encoder_finetune_strategy: null # null | freeze | ft-unfold | freeze-unfold | freeze-transformer | ft-transformer | ft-spectra-fragment
 decoder_finetune_strategy: null  # null | freeze | ft-input | freeze-input | ft-transformer | freeze-transformer | ft-output
