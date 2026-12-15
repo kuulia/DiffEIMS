@@ -1,9 +1,9 @@
 #!/bin/bash
 #SBATCH --job-name=inf_diffms
 #SBATCH --output=outfiles/inference_%j.out
-#SBATCH --time=20:00:00        # see the runtime note below -- 2h is not enough at
+#SBATCH --time=12:00:00        # see the runtime note below -- 2h is not enough at
                                # test_samples_to_generate=100
-#SBATCH --account=project_462001155
+#SBATCH --account=project_462001448
 #SBATCH --partition=small-g        # partial-node partition: standard-g bills whole nodes
 #SBATCH --nodes=1
 #SBATCH --ntasks=1                 # single process, no DDP -- see note below
