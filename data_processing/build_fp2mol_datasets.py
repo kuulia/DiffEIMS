@@ -421,6 +421,10 @@ SPECTRAL_LAYOUT: Tuple[Tuple[str, str], ...] = (
         "mixed_augment_full_sample_atmomaccs_test",
         "mixed_augment_full_sample_atmomaccs_test/mist_inputs",
     ),
+    (
+        "mixed_augment_full_sample_tms_atmomaccs_tms_test",
+        "mixed_augment_full_sample_tms_atmomaccs_tms_test/mist_inputs",
+    ),
 )
 
 # Every molecule in these datasets is held out of every *other* dataset's train
